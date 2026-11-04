@@ -31,7 +31,7 @@
 <body>
     <header class="topbar" id="topbar">
         <nav class="topbar-nav" aria-label="Điều hướng chính">
-            <button type="button" data-target="project-1,project-2">Dự án</button>
+            <button type="button" data-target="project-1,project-2,project-3">Dự án</button>
             <button type="button" data-target="skills">Kỹ năng</button>
             <button type="button" data-target="about">Giới thiệu</button>
             <button type="button" data-target="contact">Liên hệ</button>
@@ -101,7 +101,7 @@
                     </div>
                     <div class="stats-row">
                         <div class="stat">
-                            <span class="stat-num">2+</span>
+                            <span class="stat-num">3</span>
                             <span class="stat-label">Dự án</span>
                         </div>
                         <div class="stat">
@@ -140,15 +140,19 @@
                         </div>
                         <div class="skill-item">
                             <h4>BACK-END</h4>
-                            <p>Node.js • MongoDB • MySQL</p>
+                            <p>Node.js • Python (FastAPI) • MongoDB • MySQL</p>
                         </div>
                         <div class="skill-item">
                             <h4>TOOLS</h4>
-                            <p>Git / GitHub • VS Code • Vercel</p>
+                            <p>Git / GitHub • VS Code • Vercel • FFmpeg</p>
                         </div>
                         <div class="skill-item">
                             <h4>MARKETING &amp; CONTENT</h4>
                             <p>Hiểu biết cơ bản về SEO on-page</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>AI &amp; AUTOMATION</h4>
+                            <p>Tích hợp LLM API (Claude) • TTS • Tạo ảnh bằng AI • Pipeline dựng video tự động</p>
                         </div>
                     </div>
                 </div>
@@ -171,6 +175,12 @@
                             <p class="skill-note">Trang chi tiết tour và blog động theo App Router.</p>
                             <p class="skill-note">Tích hợp REST API cho tour, bài viết và bình luận.</p>
                             <p class="skill-note">Xây dựng trang quản trị dịch vụ, bình luận.</p>
+                        </div>
+                        <div class="skill-item">
+                            <h4>LUCYLAB STORY STUDIO · SIDE PROJECT</h4>
+                            <p>React • Vite • Tailwind • FastAPI • FFmpeg • LLM / TTS API</p>
+                            <p class="skill-note">Pipeline kịch bản → giọng đọc → ảnh scene → video → phụ đề.</p>
+                            <p class="skill-note">Kết nối nhiều nhà cung cấp AI qua một lớp cấu hình thống nhất.</p>
                         </div>
                     </div>
                 </div>
@@ -276,6 +286,57 @@
                             </div>
                             <div class="gallery-item">
                                 <img src="images/admin.png" alt="PickYourWay - Quản trị">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="spread content-spread reveal" id="project-3" data-title="Dự án 3">
+            <div class="left-page">
+                <div class="page-content">
+                    <h2 class="page-title">DỰ ÁN 3</h2>
+                    <div class="project-content">
+                        <h3>LucyLab Story Studio | Công cụ tạo video bằng AI</h3>
+                        <p class="project-type">Side project · Mã nguồn mở (ThangTo/LucyLab) · Tự triển khai, cấu hình &amp; vận hành · 10/2026</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>Tailwind CSS</span>
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>FFmpeg</span>
+                            <span>LLM API</span>
+                        </div>
+                        <ul class="project-list">
+                            <li>Ứng dụng chạy cục bộ biến <strong class="kw">một kịch bản thành video YouTube hoàn chỉnh</strong>: viết nội dung bằng AI, giọng đọc TTS, ảnh theo từng cảnh, phụ đề và Shorts.</li>
+                            <li>Kiến trúc <strong class="kw">React + Vite (UI) ↔ FastAPI (hơn 70 endpoint)</strong>; lưu mỗi truyện thành một project/session để khôi phục và làm lại.</li>
+                            <li>Tích hợp <strong class="kw">nhiều nhà cung cấp AI</strong> (Claude, Vivibe, Edge TTS, Azure, ElevenLabs, API tạo ảnh tương thích OpenAI) qua cấu hình trong Settings, không hard-code khóa.</li>
+                            <li>Dựng video bằng <strong class="kw">FFmpeg</strong>: bám thời lượng audio thật, phụ đề, nhạc nền, ưu tiên render GPU (NVENC) và tự chuyển sang CPU khi cần.</li>
+                            <li>Giao diện theo dõi <strong class="kw">tiến độ từng bước</strong> của tác vụ dài, báo lỗi rõ ràng để người dùng biết cần xử lý gì tiếp.</li>
+                            <li>Tôi tự cài đặt, cấu hình provider, chạy thử một video mẫu và đọc hiểu mã nguồn để nắm cách ghép pipeline AI nhiều bước.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/ThangTo/LucyLab" target="_blank" rel="noopener" class="demo-link ghost">
+                                <i class="fab fa-github"></i> Mã nguồn gốc
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-page">
+                <div class="page-content">
+                    <div class="project-gallery">
+                        <div class="gallery-main">
+                            <img src="images/lucylab-home.png" alt="LucyLab Story Studio - Màn hình chính và các bước pipeline">
+                        </div>
+                        <div class="gallery-row">
+                            <div class="gallery-item">
+                                <img src="images/lucylab-start.png" alt="LucyLab Story Studio - Chọn cách tạo nội dung">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="images/lucylab-done.png" alt="LucyLab Story Studio - Video hoàn chỉnh">
                             </div>
                         </div>
                     </div>

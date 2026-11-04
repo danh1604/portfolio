@@ -238,7 +238,7 @@
         <h2>Tóm tắt</h2>
         <ul class="summary">
             <li>Tốt nghiệp <strong>Lập trình Web</strong> tại FPT Polytechnic (2023–2026), tìm việc <strong>Fresher / Intern Front-end</strong>.</li>
-            <li>Có <strong>2 sản phẩm thực tế</strong>: website đặt lịch tiệm nail đang chạy thật và nền tảng đặt tour du lịch.</li>
+            <li>Có <strong>3 dự án</strong>: website đặt lịch tiệm nail đang chạy thật, nền tảng đặt tour du lịch và công cụ tạo video bằng AI.</li>
             <li>Làm chủ <strong>React · Next.js · TypeScript</strong>, tự deploy lên Vercel, kiểm tra kỹ trên mobile.</li>
         </ul>
     </section>
@@ -277,6 +277,22 @@
                 <li>Giao diện <strong>responsive</strong> và các tính năng <strong>quản trị</strong> dịch vụ, bình luận.</li>
             </ul>
         </div>
+
+        <div class="project">
+            <div class="project-top">
+                <div class="project-name">LucyLab Story Studio — Công cụ tạo video bằng AI</div>
+                <div class="project-date">10/2026 · Side project</div>
+            </div>
+            <div class="project-meta">Mã nguồn mở (ThangTo/LucyLab) · Tự triển khai, cấu hình và vận hành</div>
+            <div class="tags">
+                <span>React</span><span>Tailwind CSS</span><span>Python</span><span>FastAPI</span><span>FFmpeg</span><span>LLM API</span>
+            </div>
+            <ul class="points">
+                <li>Pipeline <strong>kịch bản → giọng đọc TTS → ảnh từng cảnh → video → phụ đề</strong>, chạy cục bộ; backend FastAPI với hơn 70 endpoint.</li>
+                <li>Cấu hình và kết nối <strong>nhiều nhà cung cấp AI</strong> (Claude, Edge TTS, Azure, ElevenLabs, API tạo ảnh) qua Settings, không hard-code khóa.</li>
+                <li>Dựng video bằng <strong>FFmpeg</strong> (GPU/CPU fallback); đọc hiểu mã nguồn để nắm cách ghép pipeline AI nhiều bước.</li>
+            </ul>
+        </div>
     </section>
 
     <section>
@@ -288,11 +304,15 @@
             </div>
             <div class="skill-row">
                 <div class="skill-label">Back-end</div>
-                <div class="skill-value">Node.js • MongoDB • MySQL • REST API</div>
+                <div class="skill-value">Node.js • Python (FastAPI) • MongoDB • MySQL • REST API</div>
             </div>
             <div class="skill-row">
                 <div class="skill-label">Công cụ</div>
-                <div class="skill-value">Git / GitHub • VS Code • Vercel • Hiểu biết SEO on-page</div>
+                <div class="skill-value">Git / GitHub • VS Code • Vercel • FFmpeg • Hiểu biết SEO on-page</div>
+            </div>
+            <div class="skill-row">
+                <div class="skill-label">AI</div>
+                <div class="skill-value">Tích hợp LLM API (Claude) • TTS • Tạo ảnh bằng AI</div>
             </div>
         </div>
     </section>
